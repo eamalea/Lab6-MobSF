@@ -1,0 +1,10 @@
+Date d'analyse : [Date]
+Analyste : [Votre Nom]
+VM Mobexler version : [Version ou 'Non disponible']
+APK analysé : app-debug.apk
+Taille de l'APK : [Taille]
+SHA-256 de l'APK : [Hash]
+MobSF version : [Version]
+Début d'analyse : [Heure]
+Fin d'analyse : [Heure]
+Score de sécurité : [Score / 100]

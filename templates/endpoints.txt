@@ -1,0 +1,11 @@
+Endpoints et URLs identifiés dans le code/ressources :
+---------------------------------------------------
+[URL 1] (ex: http://api.dev.example.com/login)
+  - Type : [Développement / Test / Production]
+  - Sécurité : [Chiffré HTTPS / Clair HTTP]
+  - Contexte/Localisation : [Fichier, ligne]
+
+[URL 2]
+  - Type :
+  - Sécurité :
+  - Contexte/Localisation :

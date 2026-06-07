@@ -1,0 +1,12 @@
+Configuration réseau :
+-------------------
+usesCleartextTraffic : [true / false / non spécifié]
+networkSecurityConfig : [présent / absent]
+
+Détails de network_security_config.xml (si présent) :
+- Domaines de confiance (<domain-config>) : [Liste]
+- Certificats personnalisés (<certificates>) : [Détails]
+- Configurations de débogage (<debug-overrides>) : [Détails]
+
+Risques et observations TLS :
+[Notez ici si l'application autorise des connexions non sécurisées (HTTP) ou présente des vulnérabilités de validation de certificat.]

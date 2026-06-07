@@ -1,0 +1,16 @@
+Corrélation OWASP MASVS & Tests MASTG :
+-------------------------------------
+
+Vulnérabilité 1 : [Titre]
+  - Référence MASVS : [ex: MSTG-STORAGE-14]
+  - Description de l'exigence : [Description de la règle MASVS]
+  - Preuve dans l'APK : [Fichier, ligne, ou config concernée]
+  - Impact potentiel : [Risques]
+  - Test MASTG complémentaire : [ex: MSTG-TOOL-1 : Analyse avec Frida / etc.]
+
+Vulnérabilité 2 : [Titre]
+  - Référence MASVS :
+  - Description de l'exigence :
+  - Preuve dans l'APK :
+  - Impact potentiel :
+  - Test MASTG complémentaire :

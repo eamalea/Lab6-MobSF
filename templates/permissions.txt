@@ -1,0 +1,9 @@
+Permissions dangereuses identifiées :
+------------------------------------
+[Nom de la permission 1] (ex: android.permission.READ_CONTACTS)
+  - Description : [Description]
+  - Justification/Risque : [Pourquoi c'est un risque]
+
+[Nom de la permission 2]
+  - Description :
+  - Justification/Risque :

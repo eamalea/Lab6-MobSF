@@ -1,0 +1,11 @@
+Composants exportés :
+-------------------
+[Nom du composant 1] (ex: Activity com.example.app.MainActivity)
+  - Attributs : android:exported="true" (ou avec intent-filter implicite)
+  - Description / Fonction : [Ce que fait le composant]
+  - Risques associés : [Ex: contournement d'authentification, fuite de données]
+
+[Nom du composant 2]
+  - Attributs :
+  - Description / Fonction :
+  - Risques associés :

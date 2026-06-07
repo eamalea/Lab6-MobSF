@@ -1,0 +1,13 @@
+Vulnérabilités critiques et secrets hardcodés :
+---------------------------------------------
+[Vulnérabilité 1] (ex: Clé API hardcodée dans strings.xml)
+  - Sévérité : [Critique / Élevée / Moyenne / Faible]
+  - Preuve (Localisation) : [Fichier, ligne, valeur masquée]
+  - Impact : [Conséquence possible]
+  - Remédiation : [Comment corriger]
+
+[Vulnérabilité 2]
+  - Sévérité :
+  - Preuve (Localisation) :
+  - Impact :
+  - Remédiation :
